@@ -1,0 +1,5 @@
+# Additional libraries for Phase 2B, in your existing Python 3.11 virtual environment.
+# Uses an ARM macOS-compatible FAISS release; no GPU or API keys are required.
+numpy>=1.26,<3
+faiss-cpu==1.12.0
+sentence-transformers>=3.0,<6.0

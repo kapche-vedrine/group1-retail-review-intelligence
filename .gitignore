@@ -1,0 +1,49 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+results/*
+!results/.gitkeep
+*.gguf
+*.index
+*.faiss
+
+# Local Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Customer reviews, processed datasets and FAISS indexes
+data/
+
+# Trained model checkpoints and weights
+models/
+
+# Local experiment outputs and raw review evidence
+results/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+
+# Old source-code backups
+src/*_backup.py
+src/*_before_fix.py
+src/*_previous.py
+
+# Provisional evaluation pending verification
+reports/assistant_provisional_audit.csv
+
+# Local logs
+*.log

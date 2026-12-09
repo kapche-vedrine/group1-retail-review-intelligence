@@ -1,0 +1,5 @@
+{"rating": 1.0, "title": "Broken package", "text": "The cap arrived broken", "asin": "A1", "parent_asin": "P1", "user_id": "U1", "timestamp": 1700000000000, "verified_purchase": true, "helpful_vote": 3}
+{"rating": 5.0, "title": "Great", "text": "Smells lovely", "asin": "A2", "parent_asin": "P2", "user_id": "U2", "timestamp": 1700000001000, "verified_purchase": false, "helpful_vote": 0}
+{"rating": 1.0, "title": "Broken package", "text": "The cap arrived broken", "asin": "A1", "parent_asin": "P1", "user_id": "U1", "timestamp": 1700000000000, "verified_purchase": true, "helpful_vote": 3}
+{"rating": 3.0, "title": "", "text": "", "parent_asin": "P3", "user_id": "U3", "timestamp": 1700000002000}
+{"rating": 9.0, "title": "No", "text": "Out of range", "parent_asin": "P4", "user_id": "U4", "timestamp": 1700000003000}

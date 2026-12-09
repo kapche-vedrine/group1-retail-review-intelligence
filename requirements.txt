@@ -1,0 +1,9 @@
+# Stage 1 runs entirely with Python standard library.
+# Install these only when beginning later stages:
+# polars>=1.0
+# duckdb>=1.0
+# sentence-transformers>=3.0
+# faiss-cpu>=1.8
+# rank-bm25>=0.2.2
+# streamlit>=1.35
+# llama-cpp-python>=0.2.80

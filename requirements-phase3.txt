@@ -1,0 +1,4 @@
+# Additional dependencies for pilot MiniLM cross-encoder fine-tuning.
+# Existing Phase 2B dependencies remain installed; Python 3.11.
+torch>=2.2,<3
+transformers>=4.44,<5

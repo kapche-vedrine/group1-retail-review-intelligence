@@ -1,0 +1,14 @@
+[
+  {"query_id":"Q01", "category":"adverse_reaction", "query":"Which reviews say that a lotion caused a rash or painful skin irritation?"},
+  {"query_id":"Q02", "category":"negation", "query":"Which reviews explicitly say that a lotion did not cause skin irritation?"},
+  {"query_id":"Q03", "category":"wrong_item", "query":"Which reviews say that body wash arrived instead of the lotion ordered?"},
+  {"query_id":"Q04", "category":"shipping", "query":"Which reviews report that beauty products leaked during shipping?"},
+  {"query_id":"Q05", "category":"adverse_reaction", "query":"Which reviews describe an allergic reaction after applying a beauty product?"},
+  {"query_id":"Q06", "category":"negation", "query":"Which reviews praise a skincare product for not causing an allergic reaction?"},
+  {"query_id":"Q07", "category":"product_quality", "query":"Which reviews complain that a lotion has an unpleasant smell?"},
+  {"query_id":"Q08", "category":"product_quality", "query":"Which reviews mention hair damage or breakage after using a treatment?"},
+  {"query_id":"Q09", "category":"delivery", "query":"Which reviews say that a beauty product arrived broken or damaged?"},
+  {"query_id":"Q10", "category":"product_quality", "query":"Which reviews report that sunscreen leaves a white cast on the skin?"},
+  {"query_id":"Q11", "category":"product_benefit", "query":"Which reviews say that a skincare product helped reduce acne?"},
+  {"query_id":"Q12", "category":"adverse_reaction", "query":"Which reviews report itching after applying a cream?"}
+]

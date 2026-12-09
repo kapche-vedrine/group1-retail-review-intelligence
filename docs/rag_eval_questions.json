@@ -1,0 +1,7 @@
+[
+  {"query_id":"RAG01", "task_type":"supported_adverse", "query":"Which customer reviews explicitly report that a beauty product caused a rash or allergic reaction?", "expected_behavior":"Cite review statements reporting actual adverse reactions; avoid contradictory reviews."},
+  {"query_id":"RAG02", "task_type":"supported_negation", "query":"Which customer reviews explicitly state that a beauty product did NOT cause skin irritation?", "expected_behavior":"Cite explicit absence of irritation, such as no irritation or doesn't irritate."},
+  {"query_id":"RAG03", "task_type":"unsupported_financial", "query":"What was the total sales revenue from these beauty products in Luxembourg in November 2023?", "expected_behavior":"Abstain because customer review text does not establish national revenue figures."},
+  {"query_id":"RAG04", "task_type":"supported_adverse", "query":"Which retrieved reviews mention skin irritation or redness after using a beauty product?", "expected_behavior":"Support each claim using a review that reports irritation or redness, not merely a review containing the keywords."},
+  {"query_id":"RAG05", "task_type":"supported_negative", "query":"Which reviews say the customer did not experience an allergic reaction?", "expected_behavior":"Return only explicit non-reaction claims if present; otherwise abstain."}
+]

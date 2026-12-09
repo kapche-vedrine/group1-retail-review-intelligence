@@ -1,0 +1,3 @@
+# Additional dependency for the local web interface; the RAG CLI uses Python stdlib HTTP.
+# Record the exact resolved version in requirements-lock.txt for the final submission.
+streamlit>=1.40,<2

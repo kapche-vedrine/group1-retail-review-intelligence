@@ -1,0 +1,32 @@
+[
+  {
+    "query_id": "Q07",
+    "category": "product_quality",
+    "query": "Which reviews complain that a lotion has an unpleasant smell?"
+  },
+  {
+    "query_id": "Q08",
+    "category": "product_quality",
+    "query": "Which reviews mention hair damage or breakage after using a treatment?"
+  },
+  {
+    "query_id": "Q09",
+    "category": "delivery",
+    "query": "Which reviews say that a beauty product arrived broken or damaged?"
+  },
+  {
+    "query_id": "Q10",
+    "category": "product_quality",
+    "query": "Which reviews report that sunscreen leaves a white cast on the skin?"
+  },
+  {
+    "query_id": "Q11",
+    "category": "product_benefit",
+    "query": "Which reviews say that a skincare product helped reduce acne?"
+  },
+  {
+    "query_id": "Q12",
+    "category": "adverse_reaction",
+    "query": "Which reviews report itching after applying a cream?"
+  }
+]
